@@ -18,4 +18,4 @@ Electrical and Computer Engineering, with aerospace on the side. I want to get i
 
 Python · Java · C++ (Arduino) · Colab · Onshape · Lua (Roblox)
 
-I've done a few hackathons and picked up some wins along the way. If you're working on something weird in hardware or AI, I'd like to hear about it.
+I've done a few hackathons and picked up some wins along the way. You can contact me through Zubair.zamir@gmail.com
